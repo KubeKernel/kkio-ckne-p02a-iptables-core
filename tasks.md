@@ -1,9 +1,7 @@
 # Foundational Concepts and Tools Prerequisite 02a – iptables fundamentals
 
-Used by [P02b](../p02b-kubernetes-services/tasks.md), which applies these rules to Kubernetes Services, NodePort, MASQUERADE, and NetworkPolicy.
-The fake demo endpoints are not a working application. See
-[visual recording](../../tools/VISUAL-RECORDING.md) and its application in
-[Lab 02 Service NAT](../../lab02-services-dns/tasks.md).
+Continue with Prerequisite 02b – Kubernetes Services, NAT, and policy, which applies these rules to Kubernetes Services, NodePort, MASQUERADE, and NetworkPolicy.
+The fake demo endpoints are not a working application.
 
 **Covers prereqs for:** iptables table, chain, packet-flow, and DNAT-rule inspection skills used in Kubernetes labs.
 
@@ -129,6 +127,6 @@ iptables -t nat -X DEMO-SERVICES
 
 ## Next
 
-Continue with [Prerequisite 02b – Kubernetes Services, NAT, and policy](../p02b-kubernetes-services/tasks.md).
+Continue with Prerequisite 02b – Kubernetes Services, NAT, and policy.
 
-**Next:** [Prerequisite 03 – DNS](../p03-dns/tasks.md)
+**Next:** Prerequisite 03 – DNS
